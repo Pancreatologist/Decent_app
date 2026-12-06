@@ -37,12 +37,17 @@ The interactive Shiny app is available at: https://wudikdfz.shinyapps.io/Decenta
 Source code for the app is in a separate repository: Pancreatologist/Decent_app.
 
 Data Availability
-The discovery dataset about MIMIC-IV data is reposited in the PhysioNet (https://doi.org/10.13026/kpb9-mt58) without sharing it ourselves due to the license for these data (https://physionet.org/content/mimiciv/view-license/3.1/). Part of MIMIC-IV was granted access to the MIMIC-IV databases where one of the authors (Di Wu, No. 55097674) passed the Collaborative Institutional Training Initiative program exam giving them access to the database. The validation dataset, from Xiangya and Third Xiangya hospital, is available from the corresponding authors on reasonable request to the Ethics Committee of Xiangya hospital and Third Xiangya hospital. Once the request received, the corresponding authors will deliver to the the Ethics Committee. 
+The discovery dataset about MIMIC-IV data is reposited in the PhysioNet (https://doi.org/10.13026/kpb9-mt58)
+        
+        
+        
+         without sharing it ourselves due to the license for these data (https://physionet.org/content/mimiciv/view-license/3.1/). Part of MIMIC-IV was granted access to the MIMIC-IV databases where one of the authors (Di Wu, No. 55097674) passed the Collaborative Institutional Training Initiative program exam giving them access to the database. The validation dataset, from Xiangya and Third Xiangya hospital, is available from the corresponding authors on reasonable request to the Ethics Committee of Xiangya hospital and Third Xiangya hospital. Once the request received, the corresponding authors will deliver to the the Ethics Committee. 
 
 Citation
 If you use this code or the model in your research, please cite our manuscript (once published). For now, you can reference this repository:
 
-Wu D, Cai W, Chen C, et al. Development and validation of an interpretable machine learning model for early prediction of organ failure in acute pancreatitis patients: An international multicenter cohort study. 2025. GitHub: https://github.com/Pancreatologist/Decent_app
+Wu D, Cai W,Chen C et al. Development and external evaluation of an interpretable machine-learning model for early prediction of organ failure in higher-risk acute pancreatitis patients: A multicentre cohort study. PLOS Digital Health , Article
+GitHub: https://github.com/Pancreatologist/Decent_app
 
 License
 This project is licensed under the MIT License – see the LICENSE file.
